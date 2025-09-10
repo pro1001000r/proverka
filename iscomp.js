@@ -4,7 +4,7 @@ export default function iscomp() {
  
     return (
     <>
-     Новый модуль
+     Новый модуль 123
     </>
      );
 }
